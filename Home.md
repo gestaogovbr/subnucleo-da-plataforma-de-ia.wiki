@@ -129,9 +129,8 @@ graph TD
 
 ## Contatos
 
-* **Coordenação Subnúcleo da Plataforma de IA** – [ia-plataforma@mgi.gov.br](mailto:ia-plataforma@mgi.gov.br)
+* **Coordenação do Subnúcleo da Plataforma de IA** – [cgiar@mgi.gov.br](mailto:cgiar@mgi.gov.br)
 * **Suporte Técnico** – [suporte-ia@gov.br](mailto:suporte-ia@gov.br)
-* **Canal Teams** – `Rede Colaborativa Plataforma de IA`
 
 ---
 
